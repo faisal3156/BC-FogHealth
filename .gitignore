@@ -1,0 +1,10 @@
+kaggle.json
+*.env
+.env
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/
+outputs_full/
+*.zip
+.DS_Store
