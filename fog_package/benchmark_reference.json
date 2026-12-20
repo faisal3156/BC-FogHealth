@@ -1,0 +1,57 @@
+{
+ "host": "0d785cf697c4",
+ "machine": "x86_64",
+ "processor": "x86_64",
+ "python": "3.13.18",
+ "models": [
+  {
+   "model": "CICIoMT2024_b1_model.pkl",
+   "dataset": "CICIoMT2024",
+   "method": "B1: Alamri et al. 2026",
+   "size_KB": 4790.357421875,
+   "load_s": 0.8545136809989344,
+   "lat_mean_ms": 1.2672514709774987,
+   "lat_p50_ms": 1.2179085024399683,
+   "lat_p95_ms": 1.5631812038918722,
+   "lat_p99_ms": 2.0102247552131303,
+   "throughput_batch_per_s": 36277.08452293032
+  },
+  {
+   "model": "CICIoMT2024_proposed_model.pkl",
+   "dataset": "CICIoMT2024",
+   "method": "BC-FogHealth-IDS (Proposed)",
+   "size_KB": 13613.1005859375,
+   "load_s": 1.334142569998221,
+   "lat_mean_ms": 1.9338538839438115,
+   "lat_p50_ms": 1.8058255009236746,
+   "lat_p95_ms": 2.526322304402129,
+   "lat_p99_ms": 2.648821455586585,
+   "throughput_batch_per_s": 4844.770148891418
+  },
+  {
+   "model": "WUSTL_b1_model.pkl",
+   "dataset": "WUSTL",
+   "method": "B1: Alamri et al. 2026",
+   "size_KB": 5039.29296875,
+   "load_s": 0.03848857899720315,
+   "lat_mean_ms": 1.331715797088691,
+   "lat_p50_ms": 1.3064874983683694,
+   "lat_p95_ms": 1.50366959751409,
+   "lat_p99_ms": 1.9928625632746841,
+   "throughput_batch_per_s": 26662.722003307106
+  },
+  {
+   "model": "WUSTL_proposed_model.pkl",
+   "dataset": "WUSTL",
+   "method": "BC-FogHealth-IDS (Proposed)",
+   "size_KB": 17316.7802734375,
+   "load_s": 0.21945790800236864,
+   "lat_mean_ms": 16.214520429100958,
+   "lat_p50_ms": 16.054797000833787,
+   "lat_p95_ms": 17.320125199330505,
+   "lat_p99_ms": 18.481135542679112,
+   "throughput_batch_per_s": 4458.344154744033
+  }
+ ],
+ "peak_rss_MB": 5577.46484375
+}

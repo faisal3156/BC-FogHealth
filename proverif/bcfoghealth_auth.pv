@@ -1,0 +1,52 @@
+(* BC-FogHealth: device authentication at the fog node (Algorithm 1). Dolev-Yao attacker on channel c. *)
+    free c: channel.
+
+    type skey.
+    type pkey.
+    type key.
+
+    fun pk(skey): pkey.
+    fun sign(bitstring, skey): bitstring.
+    reduc forall m: bitstring, k: skey; checksign(sign(m, k), pk(k)) = m.
+    reduc forall m: bitstring, k: skey; getmess(sign(m, k)) = m.
+
+    fun senc(bitstring, key): bitstring.
+    reduc forall m: bitstring, k: key; sdec(senc(m, k), k) = m.
+
+    fun h(bitstring): bitstring.
+
+    free devA: bitstring.
+    free vitals: bitstring [private].
+
+    event DevSend(bitstring, bitstring, bitstring).
+    event FogAccept(bitstring, bitstring, bitstring).
+
+    query attacker(vitals).
+    query i: bitstring, n: bitstring, x: bitstring; event(FogAccept(i, n, x)) ==> event(DevSend(i, n, x)).
+    query n: bitstring, x: bitstring; event(FogAccept(devA, n, x)).
+
+    table seen(bitstring).
+
+    let Device(skD: skey, k: key) =
+      new n: bitstring;
+      new t: bitstring;
+      let cc = senc(vitals, k) in
+      event DevSend(devA, n, h(cc));
+      out(c, (devA, n, t, cc, sign((devA, n, t, h(cc)), skD))).
+
+    let Fog(pkD: pkey, k: key) =
+      in(c, (i: bitstring, n: bitstring, t: bitstring, cc: bitstring, s: bitstring));
+      if i = devA then
+      let (=devA, =n, =t, hc: bitstring) = checksign(s, pkD) in
+      if hc = h(cc) then
+      get seen(=n) in 0 else
+      insert seen(n);
+      let m = sdec(cc, k) in
+      event FogAccept(devA, n, hc).
+
+    process
+      new skD: skey;
+      new k: key;
+      out(c, pk(skD));
+      ((!Device(skD, k)) | (!Fog(pk(skD), k)))
+    

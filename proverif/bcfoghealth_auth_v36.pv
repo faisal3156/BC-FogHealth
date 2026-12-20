@@ -1,0 +1,60 @@
+(* BC-FogHealth v3.6: authenticated DH key establishment, signed request, signed acknowledgement. Dolev-Yao attacker on channel c. *)
+    free c: channel.
+    type skey. type pkey. type key. type G. type exponent.
+    const g: G [data].
+    fun exp(G, exponent): G.
+    equation forall x: exponent, y: exponent; exp(exp(g, x), y) = exp(exp(g, y), x).
+    fun kdf(G): key.
+    fun pk(skey): pkey.
+    fun sign(bitstring, skey): bitstring.
+    reduc forall m: bitstring, k: skey; checksign(sign(m, k), pk(k)) = m.
+    fun senc(bitstring, key): bitstring.
+    reduc forall m: bitstring, k: key; sdec(senc(m, k), k) = m.
+    fun h(bitstring): bitstring.
+    fun g2b(G): bitstring [data, typeConverter].
+    free devA: bitstring.
+    free fogF: bitstring.
+    free vitals: bitstring [private].
+    event DevSend(bitstring, bitstring, bitstring).
+    event FogAccept(bitstring, bitstring, bitstring).
+    event FogAck(bitstring, bitstring).
+    event DevAcceptAck(bitstring, bitstring).
+    query attacker(vitals).
+    query i: bitstring, n: bitstring, x: bitstring; inj-event(FogAccept(i, n, x)) ==> inj-event(DevSend(i, n, x)).
+    query i: bitstring, n: bitstring; event(DevAcceptAck(i, n)) ==> event(FogAck(i, n)).
+    query n: bitstring; event(DevAcceptAck(devA, n)).
+
+    let Device(skD: skey, pkF: pkey) =
+      new x: exponent;
+      let gx = exp(g, x) in
+      out(c, (devA, gx, sign((devA, g2b(gx)), skD)));
+      in(c, (=fogF, gy: G, sF: bitstring));
+      if checksign(sF, pkF) = (fogF, devA, g2b(gx), g2b(gy)) then
+      let k = kdf(exp(gy, x)) in
+      new n: bitstring; new t: bitstring;
+      let cc = senc(vitals, k) in
+      event DevSend(devA, n, h(cc));
+      out(c, (devA, n, t, cc, sign((devA, n, t, h(cc)), skD)));
+      in(c, sa: bitstring);
+      if checksign(sa, pkF) = (fogF, devA, n) then
+      event DevAcceptAck(devA, n).
+
+    let Fog(skF: skey, pkD: pkey) =
+      in(c, (=devA, gx: G, sD: bitstring));
+      if checksign(sD, pkD) = (devA, g2b(gx)) then
+      new y: exponent;
+      let gy = exp(g, y) in
+      out(c, (fogF, gy, sign((fogF, devA, g2b(gx), g2b(gy)), skF)));
+      let k = kdf(exp(gx, y)) in
+      in(c, (=devA, n: bitstring, t: bitstring, cc: bitstring, s: bitstring));
+      if checksign(s, pkD) = (devA, n, t, h(cc)) then
+      let m = sdec(cc, k) in
+      event FogAccept(devA, n, h(cc));
+      event FogAck(devA, n);
+      out(c, sign((fogF, devA, n), skF)).
+
+    process
+      new skD: skey; new skF: skey;
+      out(c, pk(skD)); out(c, pk(skF));
+      ((!Device(skD, pk(skF))) | (!Fog(skF, pk(skD))))
+    
