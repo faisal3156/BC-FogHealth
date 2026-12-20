@@ -1,0 +1,7 @@
+Offered load (tx/s),Transactions,Achieved send rate (tx/s),Committed throughput (tx/s),Inclusion latency mean (s),Inclusion latency p95 (s),All transactions succeeded
+10,200,10.05,9.667,0.982,1.561,True
+50,1000,49.965,32.503,9.026,12.013,True
+100,2000,76.292,41.746,15.672,22.688,True
+150,3000,95.733,48.099,20.529,30.957,True
+200,4000,103.712,55.395,22.697,32.784,True
+300,6000,121.178,57.944,32.848,53.271,True

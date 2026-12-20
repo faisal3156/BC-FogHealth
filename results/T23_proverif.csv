@@ -1,0 +1,4 @@
+ProVerif query,Result,Property
+not attacker(vitals[]),true,payload secrecy
+"event(FogAccept(i_1,n_2,x)) ==> event(DevSend(i_1,n_2,x))",true,authentication: accepted request was sent by the device (agreement on nonce and payload hash)
+"not event(FogAccept(devA[],n_2,x))",false,sanity check: honest run reachable (expected false)

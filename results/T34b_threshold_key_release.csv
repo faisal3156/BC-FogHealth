@@ -1,0 +1,6 @@
+,Value
+Scheme,"Shamir (t = 3 of n = 5 fog nodes), prime 2^255 − 19"
+Key reconstructed from any 3 shares,yes (200 trials)
+Key from 2 shares (one compromised node + one more),not recovered
+Split per key (µs),15.3
+Reconstruction (µs),396.6

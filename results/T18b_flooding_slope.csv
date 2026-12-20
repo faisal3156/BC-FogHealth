@@ -1,0 +1,7 @@
+Dataset,Policy,"Extra Tx per 1,000 extra attack records","Extra gas (M) per 1,000 extra attack records"
+WUSTL-EHMS-2020,Store-all,1000.0,98.53
+WUSTL-EHMS-2020,"Merkle batching, no gating",180.61,15.925
+WUSTL-EHMS-2020,Attack-gated (BC-FogHealth),39.945,2.88
+CICIoMT2024,Store-all,1000.0,98.53
+CICIoMT2024,"Merkle batching, no gating",100.0,7.798
+CICIoMT2024,Attack-gated (BC-FogHealth),12.478,0.52

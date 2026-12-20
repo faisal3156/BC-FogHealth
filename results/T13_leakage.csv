@@ -1,0 +1,13 @@
+Dataset,Feature set,Method,Accuracy,F1,MCC,ROC-AUC
+WUSTL-EHMS-2020,Behavioural features only (ours),BC-FogHealth-IDS (Proposed),0.9587,0.8133,0.7998,0.9623
+WUSTL-EHMS-2020,Behavioural features only (ours),B1: Alamri et al. 2026,0.9436,0.77,0.7382,0.9586
+WUSTL-EHMS-2020,"Behavioural + identity (IP, MAC, ports, packet no.)",BC-FogHealth-IDS (Proposed),1.0,1.0,1.0,1.0
+WUSTL-EHMS-2020,"Behavioural + identity (IP, MAC, ports, packet no.)",B1: Alamri et al. 2026,1.0,1.0,1.0,1.0
+WUSTL-EHMS-2020,"identity (IP, MAC, ports, packet no.) ONLY",BC-FogHealth-IDS (Proposed),1.0,1.0,1.0,1.0
+WUSTL-EHMS-2020,"identity (IP, MAC, ports, packet no.) ONLY",B1: Alamri et al. 2026,1.0,1.0,1.0,1.0
+CICIoMT2024,Behavioural features only (ours),BC-FogHealth-IDS (Proposed),0.9507,0.96,0.8962,0.9943
+CICIoMT2024,Behavioural features only (ours),B1: Alamri et al. 2026,0.9591,0.9667,0.9139,0.9957
+CICIoMT2024,Behavioural + capture time (IAT),BC-FogHealth-IDS (Proposed),0.9526,0.9619,0.9007,0.9963
+CICIoMT2024,Behavioural + capture time (IAT),B1: Alamri et al. 2026,0.9775,0.9815,0.9527,0.998
+CICIoMT2024,capture time (IAT) ONLY,BC-FogHealth-IDS (Proposed),0.9482,0.9568,0.8931,0.9804
+CICIoMT2024,capture time (IAT) ONLY,B1: Alamri et al. 2026,0.9504,0.9586,0.8976,0.9896

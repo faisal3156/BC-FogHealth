@@ -1,0 +1,6 @@
+,single interval (τ = 0.2 s),"token bucket (B = 10, ρ = 2.0/s, D = 20 in 10 s)"
+"Ed25519 signing on the device (µs, mean)",48.77,48.36
+"Fog processing per request (µs, mean)",70.16,81.53
+"Fog processing per request (µs, p95)",168.34,168.95
+Requests per second (one core),14254.0,12266.04
+Requests processed,37306.0,37306.0

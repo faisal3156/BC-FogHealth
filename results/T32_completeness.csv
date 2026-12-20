@@ -1,0 +1,11 @@
+Dataset,Method,Legit records flagged (quarantined),"Completeness at once, v3.5 policy (%)","Critical legit readings on ledger, v3.5 (%)","Critical legit readings on ledger, v3.6 (%, by construction)",Attack records written as flagged-critical (v3.6),Extra tx for flagged-critical writes (v3.6)
+WUSTL-EHMS-2020,BC-FogHealth (ours),28,99.35,98.56,100.0,52,55
+WUSTL-EHMS-2020,B1: Alamri et al. 2026,124,97.1,98.09,100.0,51,55
+WUSTL-EHMS-2020,B2: MA-DeepCRNN 2025,1,99.98,99.52,100.0,32,33
+WUSTL-EHMS-2020,B3: BiLSTM-PoA 2026,4,99.91,99.52,100.0,31,32
+WUSTL-EHMS-2020,B4: FT-Transformer 2021,30,99.3,99.52,100.0,42,43
+CICIoMT2024,BC-FogHealth (ours),2497,91.68,,,0,0
+CICIoMT2024,B1: Alamri et al. 2026,2046,93.18,,,0,0
+CICIoMT2024,B2: MA-DeepCRNN 2025,1786,94.05,,,0,0
+CICIoMT2024,B3: BiLSTM-PoA 2026,2225,92.58,,,0,0
+CICIoMT2024,B4: FT-Transformer 2021,2452,91.83,,,0,0

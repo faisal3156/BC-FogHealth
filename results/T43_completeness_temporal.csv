@@ -1,0 +1,9 @@
+Method,Legit records quarantined,Completeness at once (%),Critical legit readings on ledger (%)
+BC-FogHealth (ours),4,99.91,100.0
+B1: Alamri et al. 2026,0,100.0,100.0
+B2: MA-DeepCRNN 2025,3,99.93,100.0
+B3: BiLSTM-PoA 2026,5,99.88,100.0
+B4: FT-Transformer 2021,2,99.95,100.0
+B5: LightGBM (tuned),0,100.0,100.0
+B6: CatBoost (tuned),0,100.0,100.0
+B7: Random forest (tuned),0,100.0,100.0

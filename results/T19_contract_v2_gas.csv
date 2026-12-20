@@ -1,0 +1,13 @@
+Transaction,Mean gas,Min,Max,n,Mean EVM time (ms)
+storeRecord (critical / anomaly),98530.0,98416,115516,209,117.8
+storeBatch (Merkle root),77982.5,77948,77984,1908,89.1
+securityAlert,31347.4,30755,47879,30,68.1
+blacklistDevice,47409.8,47389,47413,30,57.9
+registerPatient (administrator),46681.0,46681,46681,1,61.6
+grantAccess (patient),48896.0,48896,48896,30,62.6
+requestAccess (with consent),28223.0,28223,28223,30,55.0
+revokeAccess (patient),26721.0,26721,26721,30,64.2
+contract deployment (once),934966.0,934966,934966,1,
+"verifyInclusion (read-only call; batch of 10, proof length 4)",38680.0,38680,38680,1,
+"verifyInclusion (read-only call; batch of 50, proof length 6)",39716.0,39716,39716,1,
+"verifyInclusion (read-only call; batch of 100, proof length 7)",40227.0,40227,40227,1,

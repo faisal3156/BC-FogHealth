@@ -1,0 +1,5 @@
+ProVerif query,Result,Property
+not attacker(vitals[]),true,payload secrecy
+"inj-event(FogAccept(i,n_2,x_1)) ==> inj-event(DevSend(i,n_2,x_1))",true,"device → fog: injective agreement on identity, nonce and payload hash"
+"event(DevAcceptAck(i,n_2)) ==> event(FogAck(i,n_2))",true,fog → device: acknowledgement authenticity
+"not event(DevAcceptAck(devA[],n_2))",false,sanity check: honest run reachable (expected false)

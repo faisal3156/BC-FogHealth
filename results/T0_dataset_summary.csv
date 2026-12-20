@@ -1,0 +1,3 @@
+,Features,Train,Validation,Test,Attack ratio (test),Classes,Protocol
+WUSTL-EHMS-2020,30.0,10279.0,1143.0,4896.0,0.125,3.0,stratified 70/30
+CICIoMT2024,43.0,232199.0,25800.0,76688.0,0.609,6.0,official

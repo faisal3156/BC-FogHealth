@@ -1,0 +1,5 @@
+,Value
+X25519 key generation (µs),65.7
+X25519 shared secret (µs),64.3
+Ed25519 verification (µs),266.2
+Full signed key establishment (one side) (µs),536.4

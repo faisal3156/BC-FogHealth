@@ -1,0 +1,11 @@
+Policy,Tx,Attack records committed,Gas (M),Legit records quarantined,Detector FN,Tx reduction vs store-all (%),Gas saving vs store-all (%),Gas saving vs batching (%),Attack records kept off chain (%)
+Store-all (no detector),4896,590,482.403,0,,0.0,0.0,-1105.222,0.0
+"Merkle batching, no gating",508,590,40.026,0,,89.624,91.703,0.0,0.0
+Attack-gated + BC-FogHealth (ours),466,321,36.2,4,321.0,90.482,92.496,9.559,45.593
+Attack-gated + B1: Alamri et al. 2026,468,342,36.356,0,342.0,90.441,92.464,9.169,42.034
+Attack-gated + B2: MA-DeepCRNN 2025,466,320,36.2,3,320.0,90.482,92.496,9.559,45.763
+Attack-gated + B3: BiLSTM-PoA 2026,470,365,36.512,5,365.0,90.4,92.431,8.78,38.136
+Attack-gated + B4: FT-Transformer 2021,466,321,36.2,2,321.0,90.482,92.496,9.559,45.593
+Attack-gated + B5: LightGBM (tuned),466,324,36.2,0,324.0,90.482,92.496,9.559,45.085
+Attack-gated + B6: CatBoost (tuned),467,334,36.278,0,334.0,90.462,92.48,9.364,43.39
+Attack-gated + B7: Random forest (tuned),466,322,36.2,0,322.0,90.482,92.496,9.559,45.424

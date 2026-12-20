@@ -1,0 +1,7 @@
+Dataset,Method,F1 clean (mean ± std),F1 noise σ=0.1 (mean ± std),Mean Δ noisy F1,Win/Tie/Loss,Wilcoxon p
+WUSTL-EHMS-2020,BC-FogHealth-IDS (Proposed),0.8128 ± 0.0117,0.7268 ± 0.0144,,,
+WUSTL-EHMS-2020,B1: Alamri et al. 2026,0.7926 ± 0.0114,0.2377 ± 0.0096,0.4891,10/0/0,0.002
+WUSTL-EHMS-2020,B1 + aug. (rule),0.8008 ± 0.0131,0.6539 ± 0.0221,0.0728,10/0/0,0.002
+CICIoMT2024,BC-FogHealth-IDS (Proposed),0.9595 ± 0.0006,0.9496 ± 0.0005,,,
+CICIoMT2024,B1: Alamri et al. 2026,0.9660 ± 0.0021,0.8642 ± 0.0089,0.0855,10/0/0,0.002
+CICIoMT2024,B1 + aug. (rule),0.9621 ± 0.0013,0.9287 ± 0.0021,0.021,10/0/0,0.002

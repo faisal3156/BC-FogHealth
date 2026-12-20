@@ -1,0 +1,23 @@
+,Value
+File rows already in capture order (Packet_num increasing),False
+Temp: Spearman with capture position,0.17262442653751825
+Temp: lag-1 autocorrelation (capture order),0.9942010765106618
+SpO2: Spearman with capture position,0.27867526623558186
+SpO2: lag-1 autocorrelation (capture order),0.8195861034158362
+Pulse_Rate: Spearman with capture position,-0.5845695482433083
+Pulse_Rate: lag-1 autocorrelation (capture order),0.9625837617690869
+SYS: Spearman with capture position,0.5675121108259202
+SYS: lag-1 autocorrelation (capture order),0.9915885381623029
+DIA: Spearman with capture position,0.364263012593194
+DIA: lag-1 autocorrelation (capture order),0.985982420784304
+Heart_rate: Spearman with capture position,-0.4461930078922564
+Heart_rate: lag-1 autocorrelation (capture order),0.9246408032375194
+Resp_Rate: Spearman with capture position,-0.0697991350703768
+Resp_Rate: lag-1 autocorrelation (capture order),0.9649284493574868
+ST: Spearman with capture position,0.43325690704195946
+ST: lag-1 autocorrelation (capture order),0.9244543884904571
+"F1 of vital signs only, random 5-fold CV",0.7126504255943645
+"F1 of vital signs only, time-blocked 5-fold CV",0.23859649122807017
+"F1 of network features only, random 5-fold CV",0.6808373590982286
+"F1 of network features only, time-blocked 5-fold CV",0.6814671814671814
+Attack share per capture decile (min / max),0.098 / 0.151

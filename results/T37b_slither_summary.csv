@@ -1,0 +1,7 @@
+,Value
+Tool,Slither 0.11.6
+Compiler,"solc 0.8.24 (native, solc-select)"
+Detectors run,101
+Findings,4
+High-impact findings,0
+Findings without an assessment,0

@@ -1,0 +1,15 @@
+Dataset,Policy,Tx,Attack records committed,Records committed,Legit records quarantined,Critical legit readings quarantined,Gas (M),Tx reduction vs store-all (%),Gas saving vs store-all (%),Attack records kept off chain (%),Ledger contamination (% of committed),Misrouted records (missed + quarantined)
+WUSTL-EHMS-2020,Store-all (no detector),4896,614,4896,0,0,482.403,0.0,0.0,0.0,12.541,614
+WUSTL-EHMS-2020,"Merkle batching, no gating",728,614,4896,0,0,62.196,85.131,87.107,0.0,12.541,614
+WUSTL-EHMS-2020,Attack-gated + BC-FogHealth (ours),636,174,4428,28,0,53.658,87.01,88.877,71.661,3.93,202
+WUSTL-EHMS-2020,Attack-gated + B1: Alamri et al. 2026,626,152,4310,124,0,52.832,87.214,89.048,75.244,3.527,276
+WUSTL-EHMS-2020,Attack-gated + B2: MA-DeepCRNN 2025,670,291,4572,1,0,56.808,86.315,88.224,52.606,6.365,292
+WUSTL-EHMS-2020,Attack-gated + B3: BiLSTM-PoA 2026,670,293,4571,4,0,56.829,86.315,88.22,52.28,6.41,297
+WUSTL-EHMS-2020,Attack-gated + B4: FT-Transformer 2021,654,242,4494,30,0,55.308,86.642,88.535,60.586,5.385,272
+CICIoMT2024,Store-all (no detector),76688,46688,76688,0,0,7556.066,0.0,0.0,0.0,60.88,46688
+CICIoMT2024,"Merkle batching, no gating",7669,46688,76688,0,0,598.048,90.0,92.085,0.0,60.88,46688
+CICIoMT2024,Attack-gated + BC-FogHealth (ours),3358,1285,28788,2497,0,239.527,95.621,96.83,97.248,4.464,3782
+CICIoMT2024,Attack-gated + B1: Alamri et al. 2026,3382,1091,29045,2046,0,241.492,95.59,96.804,97.663,3.756,3137
+CICIoMT2024,Attack-gated + B2: MA-DeepCRNN 2025,3450,1592,29806,1786,0,247.168,95.501,96.729,96.59,5.341,3378
+CICIoMT2024,Attack-gated + B3: BiLSTM-PoA 2026,3440,1911,29686,2225,0,246.295,95.514,96.74,95.907,6.437,4136
+CICIoMT2024,Attack-gated + B4: FT-Transformer 2021,3381,1483,29031,2452,0,241.414,95.591,96.805,96.824,5.108,3935

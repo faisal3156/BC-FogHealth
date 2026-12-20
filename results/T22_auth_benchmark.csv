@@ -1,0 +1,11 @@
+,single interval (τ = 0.2 s),"token bucket (B = 10, ρ = 2.0/s, D = 20 in 10 s)"
+Legitimate requests accepted (%),85.15614791584998,99.88893244479289
+Bursting patients blacklisted,10/10,0/10
+Other legitimate devices blacklisted,0/40,0/40
+Flooding devices blacklisted,5/5,5/5
+Mean time to blacklist a flooder (s),0.01999999999999602,0.6199999999998766
+Flood requests accepted (%),0.03333333333333333,0.36666666666666664
+Replay requests rejected (%),100.0,100.0
+Forged requests rejected (%),100.0,100.0
+Unregistered requests rejected (%),100.0,100.0
+Stale requests rejected (%),100.0,100.0

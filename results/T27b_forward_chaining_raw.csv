@@ -1,0 +1,37 @@
+Fold,Method,Vital signs,F1
+1,BC-FogHealth-IDS (Proposed),True,0.4214046822742475
+1,B1: Alamri et al. 2026,True,0.39697542533081287
+1,BC-FogHealth-IDS (Proposed),False,0.6802721088435374
+1,B1: Alamri et al. 2026,False,0.6366782006920415
+2,BC-FogHealth-IDS (Proposed),True,0.6086956521739131
+2,B1: Alamri et al. 2026,True,0.4966139954853273
+2,BC-FogHealth-IDS (Proposed),False,0.4917043740573152
+2,B1: Alamri et al. 2026,False,0.433849821215733
+3,BC-FogHealth-IDS (Proposed),True,0.8040201005025126
+3,B1: Alamri et al. 2026,True,0.7700258397932817
+3,BC-FogHealth-IDS (Proposed),False,0.8009950248756219
+3,B1: Alamri et al. 2026,False,0.7939698492462312
+4,BC-FogHealth-IDS (Proposed),True,0.6972010178117048
+4,B1: Alamri et al. 2026,True,0.6433566433566433
+4,BC-FogHealth-IDS (Proposed),False,0.7086614173228346
+4,B1: Alamri et al. 2026,False,0.7049608355091384
+5,BC-FogHealth-IDS (Proposed),True,0.7310344827586207
+5,B1: Alamri et al. 2026,True,0.7310344827586207
+5,BC-FogHealth-IDS (Proposed),False,0.7162162162162162
+5,B1: Alamri et al. 2026,False,0.7210884353741497
+6,BC-FogHealth-IDS (Proposed),True,0.9060402684563759
+6,B1: Alamri et al. 2026,True,0.8589341692789969
+6,BC-FogHealth-IDS (Proposed),False,0.9152542372881356
+6,B1: Alamri et al. 2026,False,0.9121621621621622
+7,BC-FogHealth-IDS (Proposed),True,0.5317460317460317
+7,B1: Alamri et al. 2026,True,0.4188034188034188
+7,BC-FogHealth-IDS (Proposed),False,0.5196850393700787
+7,B1: Alamri et al. 2026,False,0.5158730158730159
+8,BC-FogHealth-IDS (Proposed),True,0.5569620253164557
+8,B1: Alamri et al. 2026,True,0.5033112582781457
+8,BC-FogHealth-IDS (Proposed),False,0.56
+8,B1: Alamri et al. 2026,False,0.5587301587301587
+9,BC-FogHealth-IDS (Proposed),True,0.512
+9,B1: Alamri et al. 2026,True,0.7069486404833837
+9,BC-FogHealth-IDS (Proposed),False,0.7759197324414716
+9,B1: Alamri et al. 2026,False,0.6982248520710059

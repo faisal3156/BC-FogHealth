@@ -1,0 +1,17 @@
+Dataset,Task,vs,Metric,Δ score (seed 42),McNemar p,Mean Δ score over seeds,Win/Tie/Loss,Wilcoxon p (Holm),Corrected t p,Cohen's d,ΔF1 noise σ=0.1,Δ latency (ms),Verdict (accuracy over seeds)
+WUSTL-EHMS-2020,binary,B1: Alamri et al. 2026,F1,0.0433,0.0,0.0202,8/0/2,0.0098,0.1323,1.26,0.5089,16.851,✅ better & significant
+WUSTL-EHMS-2020,binary,B2: MA-DeepCRNN 2025,F1,0.1246,0.0,0.1399,10/0/0,0.0078,0.0002,4.67,0.0561,13.332,✅ better & significant
+WUSTL-EHMS-2020,binary,B3: BiLSTM-PoA 2026,F1,0.1296,0.0,0.1593,10/0/0,0.0078,0.0002,4.44,0.0646,5.259,✅ better & significant
+WUSTL-EHMS-2020,binary,B4: FT-Transformer 2021,F1,0.081,0.0,0.0886,10/0/0,0.0078,0.0,6.4,0.4541,-0.68,✅ better & significant
+WUSTL-EHMS-2020,multiclass,B1: Alamri et al. 2026,Macro-F1,0.0185,0.0542,0.0251,10/0/0,0.0078,0.0457,1.76,binary only,13.362,✅ better & significant
+WUSTL-EHMS-2020,multiclass,B2: MA-DeepCRNN 2025,Macro-F1,0.1253,0.0,0.1638,10/0/0,0.0078,0.0001,4.91,binary only,11.276,✅ better & significant
+WUSTL-EHMS-2020,multiclass,B3: BiLSTM-PoA 2026,Macro-F1,0.1252,0.0,0.1874,10/0/0,0.0078,0.0003,4.31,binary only,2.941,✅ better & significant
+WUSTL-EHMS-2020,multiclass,B4: FT-Transformer 2021,Macro-F1,0.1168,0.0,0.1374,10/0/0,0.0078,0.0,6.74,binary only,-1.741,✅ better & significant
+CICIoMT2024,binary,B1: Alamri et al. 2026,F1,-0.0067,0.0,-0.0065,0/0/10,0.0078,0.0007,-3.28,0.0951,0.427,❌ worse (significant)
+CICIoMT2024,binary,B2: MA-DeepCRNN 2025,F1,-0.0039,0.0,0.0006,8/0/2,0.5508,0.699,0.26,0.0298,-3.249,"➖ better, not significant"
+CICIoMT2024,binary,B3: BiLSTM-PoA 2026,F1,0.0042,0.0,0.0064,10/0/0,0.0078,0.07,1.35,-0.0017,-14.273,✅ better & significant
+CICIoMT2024,binary,B4: FT-Transformer 2021,F1,0.0017,0.0004,-0.004,6/0/4,0.5566,0.5713,-0.39,0.1701,-19.526,➖ comparable (not significant)
+CICIoMT2024,multiclass,B1: Alamri et al. 2026,Macro-F1,-0.0153,0.0,-0.019,0/0/10,0.0078,0.0016,-2.93,binary only,0.129,❌ worse (significant)
+CICIoMT2024,multiclass,B2: MA-DeepCRNN 2025,Macro-F1,0.0654,0.0,0.0683,10/0/0,0.0078,0.0001,4.66,binary only,0.42,✅ better & significant
+CICIoMT2024,multiclass,B3: BiLSTM-PoA 2026,Macro-F1,0.0699,0.0,0.0837,10/0/0,0.0078,0.0001,4.27,binary only,-11.331,✅ better & significant
+CICIoMT2024,multiclass,B4: FT-Transformer 2021,Macro-F1,0.0319,0.0,0.0242,10/0/0,0.0078,0.0006,3.36,binary only,-15.701,✅ better & significant

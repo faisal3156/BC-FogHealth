@@ -1,0 +1,10 @@
+Method,Search trials (binary),Search trials (multi-class)
+BC-FogHealth (ours),150,90
+B1: Alamri et al. 2026,150,90
+B2: MA-DeepCRNN 2025,10 + 40 (WUSTL) / 20 (CICIoMT),binary configuration
+B3: BiLSTM-PoA 2026,10 + 40 (WUSTL) / 20 (CICIoMT),binary configuration
+B4: FT-Transformer 2021,10 + 40 (WUSTL) / 20 (CICIoMT),binary configuration
+B5: LightGBM (tuned),15,15
+B6: CatBoost (tuned),15,15
+B7: Random forest (tuned),15,15
+"B3-W: BiLSTM-PoA, windowed",8,binary configuration

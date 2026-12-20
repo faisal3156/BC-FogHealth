@@ -1,0 +1,4 @@
+Policy,Tx at x1,Tx at x20,"Extra Tx per 1,000 extra attack records"
+Store-all,4896.0,16106.0,1000.0
+"Merkle batching, no gating",508.0,1971.0,130.51
+Attack-gated (BC-FogHealth),466.0,1127.0,58.97

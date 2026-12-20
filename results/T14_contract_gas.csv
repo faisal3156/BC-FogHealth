@@ -1,0 +1,7 @@
+Transaction,Mean gas,Std gas,Min,Max,Mean EVM execution (ms),n
+record_checkpoint,98310.0,5.9,98277,98313,76.7,1899
+record_anomaly,98403.3,1176.6,98289,115413,73.8,210
+record_critical,98321.4,7.0,98301,98325,68.7,30
+securityAlert,31290.8,3069.8,30710,47822,64.5,30
+blacklistDevice,47365.6,4.8,47356,47368,57.9,30
+contract deployment (once),476363.0,0.0,476363,476363,,1

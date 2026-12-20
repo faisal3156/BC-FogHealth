@@ -1,0 +1,5 @@
+Detector,Impact,Confidence,Location,Assessment
+incorrect-equality,Medium,High,verifyInclusion,intended: the recomputed Merkle root must equal the stored root exactly (hash comparison)
+timestamp,Low,Medium,verifyInclusion,"intended: consent expiry uses the block time; QBFT validators bound block timestamps, and expiries are set in hours"
+timestamp,Low,Medium,requestAccess,"intended: consent expiry uses the block time; QBFT validators bound block timestamps, and expiries are set in hours"
+immutable-states,Optimization,High,admin,gas optimisation only (admin is set once in the constructor)

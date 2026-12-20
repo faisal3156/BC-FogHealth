@@ -1,0 +1,7 @@
+Task,Method,Fixed configuration (seed 42),Search repeated per seed
+binary,BC-FogHealth-IDS (Proposed),0.8128 ± 0.0117,0.8094 ± 0.0166
+binary,B1: Alamri et al. 2026,0.7926 ± 0.0114,0.7918 ± 0.0120
+binary,Ours − B1 (per-seed search),,"Δ = +0.0177, W/T/L 10/0/0, Wilcoxon p = 0.0020, corrected t p = 0.0852, d = 1.47"
+multiclass,BC-FogHealth-IDS (Proposed),0.8683 ± 0.0116,0.8687 ± 0.0100
+multiclass,B1: Alamri et al. 2026,0.8432 ± 0.0072,0.8404 ± 0.0084
+multiclass,Ours − B1 (per-seed search),,"Δ = +0.0283, W/T/L 9/0/1, Wilcoxon p = 0.0039, corrected t p = 0.0210, d = 2.12"

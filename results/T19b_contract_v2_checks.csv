@@ -1,0 +1,9 @@
+,Outcome
+Access request without consent,rejected (reverted)
+Access request after revocation,rejected (reverted)
+Consent granted by a non-patient account,rejected (reverted)
+Batch written by a non-fog account,rejected (reverted)
+Record written by a non-fog account,rejected (reverted)
+Fog node added by a non-administrator,rejected (reverted)
+Inclusion proofs of committed records verified on chain,300/300
+Tampered committed records detected by the proof,30/30

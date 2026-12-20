@@ -1,0 +1,5 @@
+dataset,method,model,size_KB,load_s,lat_mean_ms,lat_p50_ms,lat_p95_ms,lat_p99_ms,throughput_batch_per_s
+CICIoMT2024,B1: Alamri et al. 2026,CICIoMT2024_b1_model.pkl,4790.357,0.855,1.267,1.218,1.563,2.01,36277.085
+CICIoMT2024,BC-FogHealth-IDS (Proposed),CICIoMT2024_proposed_model.pkl,13613.101,1.334,1.934,1.806,2.526,2.649,4844.77
+WUSTL,B1: Alamri et al. 2026,WUSTL_b1_model.pkl,5039.293,0.038,1.332,1.306,1.504,1.993,26662.722
+WUSTL,BC-FogHealth-IDS (Proposed),WUSTL_proposed_model.pkl,17316.78,0.219,16.215,16.055,17.32,18.481,4458.344

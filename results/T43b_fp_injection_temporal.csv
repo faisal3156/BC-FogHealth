@@ -1,0 +1,33 @@
+Method,ε,Records flagged without attack (%),Alarm without attack,Records flagged under attack (%),Alarm after (records)
+BC-FogHealth (ours),0.05,0.2,no alarm,0.2,no alarm
+BC-FogHealth (ours),0.1,0.2,no alarm,0.2,no alarm
+BC-FogHealth (ours),0.2,0.2,no alarm,0.2,no alarm
+BC-FogHealth (ours),0.3,0.2,no alarm,0.2,no alarm
+B1: Alamri et al. 2026,0.05,0.0,no alarm,0.0,no alarm
+B1: Alamri et al. 2026,0.1,0.0,no alarm,0.0,no alarm
+B1: Alamri et al. 2026,0.2,0.0,no alarm,0.0,no alarm
+B1: Alamri et al. 2026,0.3,0.0,no alarm,0.0,no alarm
+B2: MA-DeepCRNN 2025,0.05,0.0,no alarm,0.0,no alarm
+B2: MA-DeepCRNN 2025,0.1,0.0,no alarm,0.0,no alarm
+B2: MA-DeepCRNN 2025,0.2,0.0,no alarm,0.0,no alarm
+B2: MA-DeepCRNN 2025,0.3,0.0,no alarm,0.0,no alarm
+B3: BiLSTM-PoA 2026,0.05,0.2,no alarm,0.2,no alarm
+B3: BiLSTM-PoA 2026,0.1,0.2,no alarm,0.2,no alarm
+B3: BiLSTM-PoA 2026,0.2,0.2,no alarm,0.2,no alarm
+B3: BiLSTM-PoA 2026,0.3,0.2,no alarm,0.2,no alarm
+B4: FT-Transformer 2021,0.05,0.2,no alarm,0.2,no alarm
+B4: FT-Transformer 2021,0.1,0.2,no alarm,0.2,no alarm
+B4: FT-Transformer 2021,0.2,0.2,no alarm,0.2,no alarm
+B4: FT-Transformer 2021,0.3,0.2,no alarm,0.2,no alarm
+B5: LightGBM (tuned),0.05,0.0,no alarm,0.0,no alarm
+B5: LightGBM (tuned),0.1,0.0,no alarm,0.0,no alarm
+B5: LightGBM (tuned),0.2,0.0,no alarm,0.0,no alarm
+B5: LightGBM (tuned),0.3,0.0,no alarm,0.0,no alarm
+B6: CatBoost (tuned),0.05,0.0,no alarm,0.0,no alarm
+B6: CatBoost (tuned),0.1,0.0,no alarm,0.0,no alarm
+B6: CatBoost (tuned),0.2,0.0,no alarm,0.0,no alarm
+B6: CatBoost (tuned),0.3,0.0,no alarm,0.0,no alarm
+B7: Random forest (tuned),0.05,0.0,no alarm,0.0,no alarm
+B7: Random forest (tuned),0.1,0.0,no alarm,0.2,no alarm
+B7: Random forest (tuned),0.2,0.0,no alarm,0.8,no alarm
+B7: Random forest (tuned),0.3,0.0,no alarm,1.2,116

@@ -1,0 +1,7 @@
+Method,Task,With vital signs,Without vital signs,Mean gain from vital signs,Runs improved,Wilcoxon p,Data-alteration recall (with / without)
+BC-FogHealth-IDS (Proposed),binary,0.8128 ± 0.0117,0.6805 ± 0.0068,0.1323,10/10,0.002,
+BC-FogHealth-IDS (Proposed),multiclass,0.8683 ± 0.0116,0.7303 ± 0.0054,0.138,10/10,0.002,0.9986 / 0.9986
+B1: Alamri et al. 2026,binary,0.7926 ± 0.0114,0.6806 ± 0.0042,0.112,10/10,0.002,
+B1: Alamri et al. 2026,multiclass,0.8432 ± 0.0072,0.7160 ± 0.0039,0.1272,10/10,0.002,0.9986 / 0.9978
+Proposed gain − B1 gain,binary,,,0.0203,,0.0059,
+Proposed gain − B1 gain,multiclass,,,0.0108,,0.1309,

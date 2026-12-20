@@ -1,0 +1,5 @@
+Method,F1 with vital signs,F1 without,Gain,Folds improved,Wilcoxon p
+BC-FogHealth-IDS (Proposed),0.6410 ± 0.1553,0.6854 ± 0.1399,-0.04440043215281659,4/9,0.734375
+B1: Alamri et al. 2026,0.6140 ± 0.1654,0.6639 ± 0.1463,-0.049948161922778386,3/9,0.1640625
+Gain of ours − gain of B1,,,0.0055477297699617996,,0.203125
+Ours − B1 (with vital signs),,,0.027011154163470115,7/9,0.1953125

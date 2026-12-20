@@ -1,0 +1,25 @@
+Method,Threshold calibrated on,F1,Recall (DR),FPR,Precision
+BC-FogHealth (ours),validation (training captures),0.9595,0.9733,0.0863,0.9461
+BC-FogHealth (ours),"capture-disjoint, best F1",0.962,0.9531,0.0444,0.9709
+BC-FogHealth (ours),"capture-disjoint, FPR ≤ 5%",0.9621,0.9588,0.0533,0.9655
+B1: Alamri et al. 2026,validation (training captures),0.9663,0.9773,0.0709,0.9555
+B1: Alamri et al. 2026,"capture-disjoint, best F1",0.9695,0.9579,0.0284,0.9813
+B1: Alamri et al. 2026,"capture-disjoint, FPR ≤ 5%",0.9684,0.9715,0.0544,0.9653
+B2: MA-DeepCRNN 2025,validation (training captures),0.9631,0.9662,0.0624,0.9602
+B2: MA-DeepCRNN 2025,"capture-disjoint, best F1",0.9636,0.963,0.0557,0.9642
+B2: MA-DeepCRNN 2025,"capture-disjoint, FPR ≤ 5%",0.9632,0.9611,0.0538,0.9653
+B3: BiLSTM-PoA 2026,validation (training captures),0.9552,0.9594,0.077,0.951
+B3: BiLSTM-PoA 2026,"capture-disjoint, best F1",0.9563,0.9539,0.0637,0.9588
+B3: BiLSTM-PoA 2026,"capture-disjoint, FPR ≤ 5%",0.9546,0.9435,0.0519,0.9659
+B4: FT-Transformer 2021,validation (training captures),0.958,0.9686,0.0835,0.9475
+B4: FT-Transformer 2021,"capture-disjoint, best F1",0.9774,0.9622,0.0105,0.993
+B4: FT-Transformer 2021,"capture-disjoint, FPR ≤ 5%",0.9665,0.9669,0.0529,0.9661
+B1 + aug. (rule),validation (training captures),0.9642,0.973,0.0706,0.9555
+B1 + aug. (rule),"capture-disjoint, best F1",0.966,0.9627,0.0473,0.9694
+B1 + aug. (rule),"capture-disjoint, FPR ≤ 5%",0.9657,0.9655,0.0532,0.9658
+B5: LightGBM (tuned),validation (training captures),0.9643,0.9773,0.0774,0.9516
+B5: LightGBM (tuned),"capture-disjoint, best F1",0.9669,0.9665,0.0507,0.9674
+B5: LightGBM (tuned),"capture-disjoint, FPR ≤ 5%",0.967,0.9702,0.0566,0.9639
+B6: CatBoost (tuned),validation (training captures),0.9646,0.974,0.0709,0.9553
+B6: CatBoost (tuned),"capture-disjoint, best F1",0.9665,0.9422,0.0118,0.992
+B6: CatBoost (tuned),"capture-disjoint, FPR ≤ 5%",0.9652,0.9663,0.0561,0.964

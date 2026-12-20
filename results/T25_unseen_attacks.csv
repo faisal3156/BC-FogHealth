@@ -1,0 +1,10 @@
+,,Recall on unseen class,Recall on unseen class,Recall when the class is seen,Recall when the class is seen,FPR,FPR
+Method,,BC-FogHealth-IDS (Proposed),B1: Alamri et al. 2026,BC-FogHealth-IDS (Proposed),B1: Alamri et al. 2026,BC-FogHealth-IDS (Proposed),B1: Alamri et al. 2026
+Dataset,Unseen class,,,,,,
+WUSTL-EHMS-2020,data alteration,0.0,0.1227,1.0,1.0,0.0103,0.0399
+WUSTL-EHMS-2020,spoofing,0.0,0.003,0.4837,0.549,0.0,0.0002
+CICIoMT2024,DDoS,0.9999,0.9992,1.0,0.9994,0.0801,0.0582
+CICIoMT2024,DoS,1.0,0.9997,1.0,0.9998,0.0831,0.0688
+CICIoMT2024,MQTT,0.6819,0.9278,0.9863,0.99,0.0845,0.0801
+CICIoMT2024,Recon,0.7957,0.8324,0.8963,0.912,0.0707,0.0501
+CICIoMT2024,Spoofing,0.5522,0.6984,0.7993,0.8211,0.0167,0.0061

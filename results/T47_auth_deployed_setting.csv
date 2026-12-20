@@ -1,0 +1,5 @@
+Setting,Bursts,Legitimate requests accepted (%),Burst readings accepted (%),Bursting patients blacklisted,Flooders at 50/s blacklisted,Time to blacklist at 50/s (s),Flood requests at 50/s accepted (%),Flooders at 15/s blacklisted,Time to blacklist at 15/s (s),Flood requests at 15/s accepted (%)
+"B = 10, ρ = 2.0/s, D = 20/10 s","short (10 in 1 s, ×3)",99.89,96.0,0/10,5/5,0.62,0.37,5/5,2.266666666666538,1.55
+"B = 10, ρ = 2.0/s, D = 20/10 s",sustained (10/s for 60 s),63.06,2.47,10/10,5/5,0.62,0.37,5/5,2.266666666666538,1.55
+"B = 30, ρ = 12.0/s, D = 50/10 s","short (10 in 1 s, ×3)",100.0,100.0,0/10,5/5,2.08,1.8,0/5,never,83.13
+"B = 30, ρ = 12.0/s, D = 50/10 s",sustained (10/s for 60 s),100.0,100.0,0/10,5/5,2.08,1.8,0/5,never,83.13

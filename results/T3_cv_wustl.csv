@@ -1,0 +1,6 @@
+Method,F1 (mean ± std),MCC (mean ± std),Wilcoxon p (F1 vs Proposed)
+BC-FogHealth-IDS (Proposed),0.8272 ± 0.0257,0.8111 ± 0.0262,
+B1: Alamri et al. 2026,0.7995 ± 0.0244,0.7848 ± 0.0243,0.001953125
+B2: MA-DeepCRNN 2025,0.6775 ± 0.0487,0.6825 ± 0.0446,0.001953125
+B3: BiLSTM-PoA 2026,0.6753 ± 0.0456,0.6874 ± 0.0377,0.001953125
+B4: FT-Transformer 2021,0.7271 ± 0.0428,0.7151 ± 0.0377,0.001953125

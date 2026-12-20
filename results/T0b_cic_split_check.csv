@@ -1,0 +1,6 @@
+,Value
+"Adversarial AUC (benign, train vs test part)",0.7055
+"Adversarial AUC (attacks, train vs test part)",0.7482
+Max KS (benign),0.1129
+Most shifted feature,Min
+Protocol used,official

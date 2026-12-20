@@ -1,0 +1,15 @@
+Check,Result,Detail
+"WUSTL: 16,318 records",PASS,"found 16,318"
+"WUSTL: 14,272 normal / 2,046 attack",PASS,"{0: 14272, 1: 2046}"
+WUSTL: all 8 patient vitals present,PASS,missing []
+WUSTL: no missing values,PASS,0 missing cells
+CIC train: part present,PASS,19 entries
+CIC train: every label recognised,PASS,unrecognised: 
+CIC train: Benign + 18 attack sub-types,PASS,"19 sub-types, 7,155,702 rows"
+CIC train: no empty file / class,PASS,0 empty
+CIC test: part present,PASS,19 entries
+CIC test: every label recognised,PASS,unrecognised: 
+CIC test: Benign + 18 attack sub-types,PASS,"19 sub-types, 1,612,117 rows"
+CIC test: no empty file / class,PASS,0 empty
+CIC: all 45 official features present,PASS,45/45
+"CIC: official window statistics (Number mean≈9.5, max 15)",PASS,all files consistent

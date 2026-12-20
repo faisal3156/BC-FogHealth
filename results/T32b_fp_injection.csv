@@ -1,0 +1,17 @@
+Dataset,Method,ε,Alarm threshold (flag share),Alarm without attack (records),Records flagged without attack (%),Records flagged under attack (%),Alarm after (records),Legit records kept off chain with alarm (%),Completeness with alarm (%)
+WUSTL-EHMS-2020,BC-FogHealth (ours),0.05,0.02,no alarm,0.4,2.6,288,1.0,99.0
+WUSTL-EHMS-2020,BC-FogHealth (ours),0.1,0.02,no alarm,0.4,2.2,208,0.8,99.2
+WUSTL-EHMS-2020,BC-FogHealth (ours),0.2,0.02,no alarm,0.4,3.4,208,1.0,99.0
+WUSTL-EHMS-2020,BC-FogHealth (ours),0.3,0.02,no alarm,0.4,3.2,261,1.2,98.8
+WUSTL-EHMS-2020,B1: Alamri et al. 2026,0.05,0.08,no alarm,3.0,13.0,100,1.6,98.4
+WUSTL-EHMS-2020,B1: Alamri et al. 2026,0.1,0.08,no alarm,3.0,11.2,169,2.8,97.2
+WUSTL-EHMS-2020,B1: Alamri et al. 2026,0.2,0.08,no alarm,3.0,7.8,197,2.6,97.4
+WUSTL-EHMS-2020,B1: Alamri et al. 2026,0.3,0.08,no alarm,3.0,6.8,175,2.2,97.8
+CICIoMT2024,BC-FogHealth (ours),0.05,0.05,114,7.4,22.6,100,4.2,95.8
+CICIoMT2024,BC-FogHealth (ours),0.1,0.05,114,7.4,25.4,100,4.8,95.2
+CICIoMT2024,BC-FogHealth (ours),0.2,0.05,114,7.4,29.8,100,5.4,94.6
+CICIoMT2024,BC-FogHealth (ours),0.3,0.05,114,7.4,38.2,100,6.8,93.2
+CICIoMT2024,B1: Alamri et al. 2026,0.05,0.04,128,5.8,45.4,100,7.4,92.6
+CICIoMT2024,B1: Alamri et al. 2026,0.1,0.04,128,5.8,59.8,100,10.2,89.8
+CICIoMT2024,B1: Alamri et al. 2026,0.2,0.04,128,5.8,78.6,100,13.4,86.6
+CICIoMT2024,B1: Alamri et al. 2026,0.3,0.04,128,5.8,83.2,100,14.8,85.2

@@ -1,0 +1,9 @@
+,Value
+Block period configured (s),1
+Block period measured (s),1.0006556510925293
+Validators,4
+Block period with one validator stopped (s),2.5
+Transactions included with one validator stopped,20/20
+Finality,immediate (QBFT: a block is final once included)
+Besu,25.8.0
+CPU cores,2

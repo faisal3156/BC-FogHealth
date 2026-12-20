@@ -1,0 +1,31 @@
+Dataset,Flood,Rate rule,Flood requests sent,Flood requests reaching the IDS,Extra ledger tx,Attack records committed
+WUSTL-EHMS-2020,"1 device(s) × 10 req/s, 60 s",no rate rule,600,600,21,161
+WUSTL-EHMS-2020,"1 device(s) × 10 req/s, 60 s","B=10, ρ=2/s, D=20/10 s (paper)",600,17,1,8
+WUSTL-EHMS-2020,"1 device(s) × 10 req/s, 60 s","B=20, ρ=5/s, D=50/10 s",600,88,3,24
+WUSTL-EHMS-2020,"1 device(s) × 10 req/s, 60 s","B=20, ρ=10/s, D=50/10 s",600,600,20,150
+WUSTL-EHMS-2020,"1 device(s) × 10 req/s, 60 s","B=30, ρ=12/s, D=50/10 s (clinical)",600,600,21,173
+WUSTL-EHMS-2020,"5 device(s) × 50 req/s, 60 s",no rate rule,15000,15000,541,4336
+WUSTL-EHMS-2020,"5 device(s) × 50 req/s, 60 s","B=10, ρ=2/s, D=20/10 s (paper)",15000,55,1,14
+WUSTL-EHMS-2020,"5 device(s) × 50 req/s, 60 s","B=20, ρ=5/s, D=50/10 s",15000,135,4,27
+WUSTL-EHMS-2020,"5 device(s) × 50 req/s, 60 s","B=20, ρ=10/s, D=50/10 s",15000,185,8,61
+WUSTL-EHMS-2020,"5 device(s) × 50 req/s, 60 s","B=30, ρ=12/s, D=50/10 s (clinical)",15000,270,9,66
+WUSTL-EHMS-2020,"5 device(s) × 200 req/s, 60 s",no rate rule,60000,60000,2129,16992
+WUSTL-EHMS-2020,"5 device(s) × 200 req/s, 60 s","B=10, ρ=2/s, D=20/10 s (paper)",60000,50,2,15
+WUSTL-EHMS-2020,"5 device(s) × 200 req/s, 60 s","B=20, ρ=5/s, D=50/10 s",60000,105,3,27
+WUSTL-EHMS-2020,"5 device(s) × 200 req/s, 60 s","B=20, ρ=10/s, D=50/10 s",60000,115,4,30
+WUSTL-EHMS-2020,"5 device(s) × 200 req/s, 60 s","B=30, ρ=12/s, D=50/10 s (clinical)",60000,175,7,55
+CICIoMT2024,"1 device(s) × 10 req/s, 60 s",no rate rule,600,600,8,17
+CICIoMT2024,"1 device(s) × 10 req/s, 60 s","B=10, ρ=2/s, D=20/10 s (paper)",600,17,0,0
+CICIoMT2024,"1 device(s) × 10 req/s, 60 s","B=20, ρ=5/s, D=50/10 s",600,88,1,1
+CICIoMT2024,"1 device(s) × 10 req/s, 60 s","B=20, ρ=10/s, D=50/10 s",600,600,8,21
+CICIoMT2024,"1 device(s) × 10 req/s, 60 s","B=30, ρ=12/s, D=50/10 s (clinical)",600,600,7,12
+CICIoMT2024,"5 device(s) × 50 req/s, 60 s",no rate rule,15000,15000,188,423
+CICIoMT2024,"5 device(s) × 50 req/s, 60 s","B=10, ρ=2/s, D=20/10 s (paper)",15000,55,0,1
+CICIoMT2024,"5 device(s) × 50 req/s, 60 s","B=20, ρ=5/s, D=50/10 s",15000,135,2,4
+CICIoMT2024,"5 device(s) × 50 req/s, 60 s","B=20, ρ=10/s, D=50/10 s",15000,185,3,5
+CICIoMT2024,"5 device(s) × 50 req/s, 60 s","B=30, ρ=12/s, D=50/10 s (clinical)",15000,270,5,12
+CICIoMT2024,"5 device(s) × 200 req/s, 60 s",no rate rule,60000,60000,750,1671
+CICIoMT2024,"5 device(s) × 200 req/s, 60 s","B=10, ρ=2/s, D=20/10 s (paper)",60000,50,1,0
+CICIoMT2024,"5 device(s) × 200 req/s, 60 s","B=20, ρ=5/s, D=50/10 s",60000,105,1,0
+CICIoMT2024,"5 device(s) × 200 req/s, 60 s","B=20, ρ=10/s, D=50/10 s",60000,115,1,3
+CICIoMT2024,"5 device(s) × 200 req/s, 60 s","B=30, ρ=12/s, D=50/10 s (clinical)",60000,175,3,6

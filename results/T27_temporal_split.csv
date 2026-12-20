@@ -1,0 +1,21 @@
+Task,Method,Vital signs,F1,MCC,ROC-AUC,FPR (FAR),Macro-F1,Weighted-F1
+binary,BC-FogHealth-IDS (Proposed),yes,0.6234,0.6456,0.8443,0.0009,,
+binary,B1: Alamri et al. 2026,yes,0.5919,0.624,0.8366,0.0,,
+binary,B2: MA-DeepCRNN 2025,yes,0.6225,0.6457,0.8154,0.0007,,
+binary,B3: BiLSTM-PoA 2026,yes,0.6227,0.6441,0.6793,0.0012,,
+binary,B4: FT-Transformer 2021,yes,0.6249,0.6485,0.7896,0.0005,,
+binary,B5: LightGBM (tuned),yes,0.5645,0.6025,0.8131,0.0,,
+binary,B6: CatBoost (tuned),yes,0.5936,0.6254,0.8075,0.0,,
+binary,B7: Random forest (tuned),yes,0.6247,0.6501,0.8167,0.0,,
+binary,BC-FogHealth-IDS (Proposed),no,0.6225,0.6457,0.8539,0.0007,,
+binary,B1: Alamri et al. 2026,no,0.6237,0.6424,0.8499,0.0019,,
+multiclass,BC-FogHealth-IDS (Proposed),yes,,0.6589,,,0.7224,0.9086
+multiclass,B1: Alamri et al. 2026,yes,,0.4321,,,0.7177,0.8701
+multiclass,B2: MA-DeepCRNN 2025,yes,,0.6571,,,0.7238,0.909
+multiclass,B3: BiLSTM-PoA 2026,yes,,0.657,,,0.7231,0.909
+multiclass,B4: FT-Transformer 2021,yes,,0.562,,,0.7259,0.901
+multiclass,B5: LightGBM (tuned),yes,,0.6568,,,0.726,0.9092
+multiclass,B6: CatBoost (tuned),yes,,0.6589,,,0.7224,0.9086
+multiclass,B7: Random forest (tuned),yes,,0.6626,,,0.7269,0.9098
+multiclass,BC-FogHealth-IDS (Proposed),no,,0.5303,,,0.7231,0.8964
+multiclass,B1: Alamri et al. 2026,no,,0.3908,,,0.707,0.8236

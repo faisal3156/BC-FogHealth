@@ -1,0 +1,9 @@
+Method,Mean rank (dataset-task blocks),Mean rank (all runs)
+BC-FogHealth-IDS (Proposed),1.75,1.7
+B1: Alamri et al. 2026,1.5,1.525
+B2: MA-DeepCRNN 2025,4.0,3.925
+B3: BiLSTM-PoA 2026,5.0,4.725
+B4: FT-Transformer 2021,2.75,3.125
+Friedman p,0.0067,0.0
+Nemenyi CD (α=0.05),3.05,0.9645
+Number of blocks,4.0,40.0

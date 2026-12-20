@@ -1,0 +1,37 @@
+Dataset,Method,Stage-1 val score,Stage-2 val score,Kept
+WUSTL-EHMS-2020,proposed,0.8936,0.8851,stage 1
+WUSTL-EHMS-2020,b1,0.871,0.8706,stage 1
+WUSTL-EHMS-2020,crnn,0.6678,0.6599,stage 1
+WUSTL-EHMS-2020,bilstm,0.6237,0.6098,stage 1
+WUSTL-EHMS-2020,ft,0.7591,0.8117,stage 2
+CICIoMT2024,proposed,0.999,0.9989,stage 1
+CICIoMT2024,b1,0.999,0.999,stage 2
+CICIoMT2024,crnn,0.9969,0.9968,stage 1
+CICIoMT2024,bilstm,0.9961,0.9964,stage 2
+CICIoMT2024,ft,0.9981,0.9981,stage 1
+WUSTL-EHMS-2020,proposed (multi-class),,0.8644,multi-class search
+WUSTL-EHMS-2020,b1 (multi-class),,0.8217,multi-class search
+CICIoMT2024,proposed (multi-class),,0.8788,multi-class search
+CICIoMT2024,b1 (multi-class),,0.8694,multi-class search
+WUSTL-EHMS-2020,proposed (binary) stage 3,0.8671,0.8659,previous (stage 3 gain too small)
+WUSTL-EHMS-2020,b1 (binary) stage 3,0.8497,0.8421,previous (stage 3 gain too small)
+WUSTL-EHMS-2020,proposed (multiclass) stage 3,0.8297,0.8499,stage 3 (3-fold CV on train+validation)
+WUSTL-EHMS-2020,b1 (multiclass) stage 3,0.8089,0.8321,stage 3 (3-fold CV on train+validation)
+CICIoMT2024,proposed (binary) stage 3,0.999,0.9991,previous (stage 3 gain too small)
+CICIoMT2024,b1 (binary) stage 3,0.999,0.999,previous (stage 3 gain too small)
+CICIoMT2024,proposed (multiclass) stage 3,0.8785,0.8787,previous (stage 3 gain too small)
+CICIoMT2024,b1 (multiclass) stage 3,0.8694,0.8694,previous (stage 3 gain too small)
+WUSTL-EHMS-2020,proposed (binary) stage 4,0.8009,0.8172,"stage 4 (5-fold CV on train+validation); latency rule: kept stack3 (best fast 0.8043 < 0.8172 - 0.003) | robustness rule: aug_sigma 0.0:0.7932/0.6930, 0.02:0.8166/0.6635, 0.05:0.8172/0.7084, 0.1:0.8127/0.7458, 0.2:0.8061/0.7379 -> 0.05"
+WUSTL-EHMS-2020,b1 (binary) stage 4,0.7856,0.7881,stage 4 (5-fold CV on train+validation)
+WUSTL-EHMS-2020,proposed (multiclass) stage 4,0.8553,0.859,"stage 4 (5-fold CV on train+validation); latency rule: kept stack (best fast 0.8413 < 0.8553 - 0.003) | robustness rule: aug_sigma 0.0:0.8370/0.6354, 0.02:0.8590/0.8127, 0.05:0.8551/0.8266, 0.1:0.8553/0.8272, 0.2:0.8493/0.8192 -> 0.02"
+WUSTL-EHMS-2020,b1 (multiclass) stage 4,0.8301,0.8361,stage 4 (5-fold CV on train+validation)
+CICIoMT2024,proposed (binary) stage 4,0.9844,0.9824,"stage 4 (hold-out validation); robustness rule: aug_sigma 0.0:0.9844/0.8939, 0.02:0.9823/0.9388, 0.05:0.9825/0.9605, 0.1:0.9821/0.9666, 0.2:0.9824/0.9675 -> 0.2"
+CICIoMT2024,b1 (binary) stage 4,0.9838,0.9838,previous (no gain)
+CICIoMT2024,proposed (multiclass) stage 4,0.8788,0.879,"stage 4 (hold-out validation); latency rule: stack3 (0.8788) -> blend (0.8790) | robustness rule: aug_sigma 0.0:0.8790/0.5428, 0.02:0.8677/0.6982, 0.05:0.8667/0.7536, 0.1:0.8657/0.7725, 0.2:0.8652/0.7691 -> 0.0"
+CICIoMT2024,b1 (multiclass) stage 4,0.8694,0.8714,stage 4 (hold-out validation)
+WUSTL-EHMS-2020,"crnn (binary) stage 5 (deep baselines, 40 trials)",0.6058,0.6758,stage 5 (validation F1)
+WUSTL-EHMS-2020,"bilstm (binary) stage 5 (deep baselines, 40 trials)",0.6606,0.6698,stage 5 (validation F1)
+WUSTL-EHMS-2020,"ft (binary) stage 5 (deep baselines, 40 trials)",0.6983,0.7778,stage 5 (validation F1)
+CICIoMT2024,"crnn (binary) stage 5 (deep baselines, 20 trials)",0.9682,0.9691,previous (no gain)
+CICIoMT2024,"bilstm (binary) stage 5 (deep baselines, 20 trials)",0.961,0.9672,stage 5 (validation F1)
+CICIoMT2024,"ft (binary) stage 5 (deep baselines, 20 trials)",0.9742,0.9777,stage 5 (validation F1)

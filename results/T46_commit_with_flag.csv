@@ -1,0 +1,4 @@
+Flood after alarm,Requests sent,Accepted by the rate rule,"Tx, v3.6 (one per record, no rate rule)","Tx, v3.6 with rate rule","Tx, v3.7 (flagged Merkle batches + rate rule)","Tx per 1,000 flood requests, v3.7",Unflagged attack records committed
+"1 device(s) × 50 req/s, 60 s",3000,54,3000,54,6,2.0,0
+"5 device(s) × 50 req/s, 60 s",15000,270,15000,270,27,1.8,0
+"5 device(s) × 200 req/s, 60 s",60000,175,60000,175,18,0.3,0
