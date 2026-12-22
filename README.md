@@ -1,6 +1,6 @@
 # BC-FogHealth
 
-Code, models and results for the paper **"BC-FogHealth: Blockchain-Enabled Fog Computing for Secure and Scalable Healthcare 5.0 IoT Systems"**.
+Code, models and results for the paper **"BC-FogHealth: An Attack-Gated Blockchain Ledger for Secure and Scalable Fog-Based Internet of Medical Things"**.
 
 BC-FogHealth couples a fog intrusion detector with a permissioned ledger. The detector decides what the ledger may store: flagged records are quarantined, clinically critical readings are written at once, and all other accepted records are committed in Merkle batches. This **attack-gated Merkle ledger** bounds unflagged ledger poisoning by the detector's false negatives and makes ledger load follow clinical events rather than attack traffic.
 
